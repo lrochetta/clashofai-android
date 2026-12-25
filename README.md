@@ -1,6 +1,8 @@
 # Clash of AI pour Android
 
-**[Télécharger la version 0.6.0 du 25/12/2026](https://github.com/lrochetta/clashofai-android/releases/download/v0.6.0/Clash-of-AI-0.6.0.apk)** · [Notes de version et empreinte](https://github.com/lrochetta/clashofai-android/releases/tag/v0.6.0)
+**[Télécharger la version 0.12.0 du 25/12/2026](https://github.com/lrochetta/clashofai-android/releases/download/v0.12.0/Clash-of-AI-0.12.0.apk)** · [Notes de version et empreinte](https://github.com/lrochetta/clashofai-android/releases/tag/v0.12.0)
+
+Dans **Opérations**, lance une course contre sept cités, compose ton armée et étends ton réseau sur six territoires et trois stations orbitales. Atteins l’AGI, puis ouvre **Singularité** pour choisir la fin de la partie. Les missions de saison permettent de gagner des fanions. En mode histoire, les six chapitres des **Chroniques** te donnent un choix avant chaque front.
 
 Choisis l’une des huit cités en **Mode libre**. La carte est quatre fois plus grande. Ouvre **Industrie** pour récolter du sable, de la silice et du silicium. Fabrique des chipsets puis des GPU pour développer ta GigaMega Factory. Le premier satellite coûte 805 pièces, installations comprises. Le troisième vol installe ton datacenter en orbite.
 
@@ -22,6 +24,6 @@ Pour remporter la couronne en **mode libre**, défends les trois tours et abats 
 
 L’APK est prévu pour Android 8 ou plus récent avec Android System WebView à jour. Utilise le fichier APK joint à la version et compare son empreinte SHA-256 avec celle publiée. Garde la même application installée pour conserver tes parties lors des mises à jour.
 
-La version 0.6.0 utilise la permission Internet pour vérifier la version minimale au lancement. Le jeu solo fonctionne hors ligne sauf si une mise à jour obligatoire a déjà été détectée. La ligue et le coffre en ligne sont disponibles sur le site. Depuis la version 0.4.1, installe manuellement la première mise à jour. Les parties restent sur l’appareil. L’application et le navigateur disposent chacun de six emplacements distincts. Désinstaller l’application ou effacer ses données supprime les sauvegardes locales.
+La version 0.12.0 utilise la permission Internet pour vérifier la version minimale au lancement. Le jeu solo fonctionne hors ligne sauf si une mise à jour obligatoire a déjà été détectée. La ligue et le coffre en ligne sont disponibles sur le site. Depuis la version 0.4.1, installe manuellement la première mise à jour. Les parties restent sur l’appareil. L’application et le navigateur disposent chacun de six emplacements distincts. Désinstaller l’application ou effacer ses données supprime les sauvegardes locales.
 
 Ce dépôt distribue les versions Android signées et leurs empreintes. Les essais sur appareil physique restent à confirmer.
