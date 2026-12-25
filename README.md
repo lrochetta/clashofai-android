@@ -1,5 +1,9 @@
 # Clash of AI pour Android
 
+**[Télécharger la version 0.5.0 du 25/12/2026](https://github.com/lrochetta/clashofai-android/releases/download/v0.5.0/Clash-of-AI-0.5.0.apk)** · [Notes de version et empreinte](https://github.com/lrochetta/clashofai-android/releases/tag/v0.5.0)
+
+En mode libre, ouvre le Conseil des trois couronnes, bâtis les tours de tes alliés et affronte le Titan d’Hélios. Le générique de Melachim Studio s’adapte à l’orientation du téléphone. Touche les pièces de chaque mine ou récolte tout avec le trésor. À 100 pièces, l’éclaireur les rapporte automatiquement. Avec **Explorer**, il parcourt les filons et rentre à la base. Sur la grille, touche une case puis confirme sur la même case.
+
 Mène Fort Azur dans la course aux six fragments d’intelligence artificielle. Explore la vallée, construis tes défenses et choisis tes alliés.
 
 [Jouer sur le Web](https://clashofai.melachim.com.br/) · [Voir les versions Android et télécharger l’APK](https://github.com/lrochetta/clashofai-android/releases)
@@ -16,6 +20,6 @@ Le **mode libre** permet de bâtir et de combattre sans fin. Le **défi du jour*
 
 L’APK est prévu pour Android 8 ou plus récent avec Android System WebView à jour. Utilise le fichier APK joint à la version et compare son empreinte SHA-256 avec celle publiée. Garde la même application installée pour conserver tes parties lors des mises à jour.
 
-Cette édition fonctionne hors ligne avec les ressources du jeu embarquées. Les parties restent sur l’appareil. L’application et le navigateur disposent chacun de six emplacements distincts. Désinstaller l’application ou effacer ses données supprime les sauvegardes locales.
+La version 0.5.0 utilise la permission Internet pour vérifier la version minimale au lancement. Le jeu solo fonctionne hors ligne sauf si une mise à jour obligatoire a déjà été détectée. La ligue et le coffre en ligne sont disponibles sur le site. Depuis la version 0.4.1, installe manuellement la première mise à jour. Les parties restent sur l’appareil. L’application et le navigateur disposent chacun de six emplacements distincts. Désinstaller l’application ou effacer ses données supprime les sauvegardes locales.
 
 Ce dépôt distribue les versions Android signées et leurs empreintes. Les essais sur appareil physique restent à confirmer.
