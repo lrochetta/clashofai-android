@@ -1,6 +1,19 @@
-# Clash of AI pour Android
+# Clash of AI · Android et essai iPad
 
-**[Télécharger la version 0.12.0 du 25/12/2026](https://github.com/lrochetta/clashofai-android/releases/download/v0.12.0/Clash-of-AI-0.12.0.apk)** · [Notes de version et empreinte](https://github.com/lrochetta/clashofai-android/releases/tag/v0.12.0)
+**[Télécharger la version 0.13.0 du 26/12/2026](https://github.com/lrochetta/clashofai-android/releases/download/v0.13.0/Clash-of-AI-0.13.0.apk)** · [Notes de version et empreinte](https://github.com/lrochetta/clashofai-android/releases/tag/v0.13.0)
+
+[Essayer la version iPad avec Swift Playground](https://github.com/lrochetta/clashofai-android/releases/download/v0.13.0/ClashOfAI.swiftpm.zip) · [Nouveautés du 26 décembre](https://github.com/lrochetta/clashofai-android/releases/tag/v0.13.0)
+
+## Les fronts vivants · 26 décembre 2026
+
+- Les rivaux peuvent reprendre tes secteurs et tes stations ou intercepter un convoi. Défends la position, riposte ou négocie une coalition.
+- Les six fins de la Singularité donnent chacune un héritage différent à la course suivante.
+- Sur le Web, joue un duel Armées de 75 secondes avec cartes, héros et formations. Dans la Ligue, les dégâts de tes alliés s’additionnent sur un bastion de 300 points.
+- Dans le coffre Web, relie deux profils par code pour synchroniser une ville hors combat. Si les deux copies progressent, choisis celle à garder.
+- Les six chapitres gagnent 18 plans animés. Retrouve les voix françaises d’Iris et d’Hélios, des thèmes pour l’accueil et la bataille et des bruitages pour les machines et les troupes.
+- Sur Android, le générique se joue en entier avec le son. Le solo et les médias restent sur l’appareil. Les bâtiments changent de silhouette à chaque amélioration.
+
+## Jouer
 
 Dans **Opérations**, lance une course contre sept cités, compose ton armée et étends ton réseau sur six territoires et trois stations orbitales. Atteins l’AGI, puis ouvre **Singularité** pour choisir la fin de la partie. Les missions de saison permettent de gagner des fanions. En mode histoire, les six chapitres des **Chroniques** te donnent un choix avant chaque front.
 
@@ -24,6 +37,8 @@ Pour remporter la couronne en **mode libre**, défends les trois tours et abats 
 
 L’APK est prévu pour Android 8 ou plus récent avec Android System WebView à jour. Utilise le fichier APK joint à la version et compare son empreinte SHA-256 avec celle publiée. Garde la même application installée pour conserver tes parties lors des mises à jour.
 
-La version 0.12.0 utilise la permission Internet pour vérifier la version minimale au lancement. Le jeu solo fonctionne hors ligne sauf si une mise à jour obligatoire a déjà été détectée. La ligue et le coffre en ligne sont disponibles sur le site. Depuis la version 0.4.1, installe manuellement la première mise à jour. Les parties restent sur l’appareil. L’application et le navigateur disposent chacun de six emplacements distincts. Désinstaller l’application ou effacer ses données supprime les sauvegardes locales.
+La version 0.13.0 embarque le jeu, ses vidéos et ses sons. Elle utilise la permission Internet pour vérifier la version minimale sur GitHub au lancement. Le jeu solo fonctionne hors ligne sauf si une mise à jour obligatoire a déjà été détectée. La ligue et le coffre en ligne sont disponibles sur le site. Depuis la version 0.4.1, installe manuellement la première mise à jour. Les parties restent sur l’appareil. L’application et le navigateur disposent chacun de six emplacements distincts. Désinstaller l’application ou effacer ses données supprime les sauvegardes locales.
 
-Ce dépôt distribue les versions Android signées et leurs empreintes. Les essais sur appareil physique restent à confirmer.
+## Sur iPad
+
+[Télécharger le projet Swift Playground](https://github.com/lrochetta/clashofai-android/releases/download/v0.13.0/ClashOfAI.swiftpm.zip). Décompresse l’archive dans Fichiers et ouvre **ClashOfAI.swiftpm** avec Swift Playground. Le projet contient le jeu solo hors ligne. La compilation sur iPad et les essais sur appareils physiques restent à confirmer.
