@@ -19,6 +19,8 @@ Dans **Au-delà des six**, ouvre **Quartiers artisanaux**. Le premier atelier de
 
 ## Jouer
 
+Sur le Web, recharge les anciens onglets avant de reprendre une partie sur deux appareils. Si la synchronisation reste suspendue, ouvre **Coffre → Synchroniser ma ville** et compare les deux copies avant d’en choisir une.
+
 Dans ta campagne victorieuse, touche **Continuer · Au-delà des six**. Une offre publique d’achat coûte 240 pièces. Avec un port neutre, tu démarres à 36 voix. **Sauver les quais** apporte 15 voix en échange d’une caisse de vivres. À 51 voix, tiens le scrutin puis choisis la seconde rive pour construire. L’or est partagé avec ta cité et les tours sont sauvegardés automatiquement.
 
 Dans le village, **Outils** regroupe la météo, la recherche, l’industrie et les défenses. Le bouton doré t’indique quand bâtir le premier canon. Pour revoir le film depuis ta cité, ouvre **?** puis **Revoir le film**.
