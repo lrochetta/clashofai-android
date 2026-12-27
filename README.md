@@ -1,16 +1,21 @@
 # Clash of AI · Android et essai iPad
 
-**[Télécharger la version 0.14.0 du 27/12/2026](https://github.com/lrochetta/clashofai-android/releases/download/v0.14.0/Clash-of-AI-0.14.0.apk)** · [Notes de version et empreinte](https://github.com/lrochetta/clashofai-android/releases/tag/v0.14.0)
+**[Télécharger la version 0.15.0 du 27/12/2026](https://github.com/lrochetta/clashofai-android/releases/download/v0.15.0/Clash-of-AI-0.15.0.apk)** · [Notes de version et empreinte](https://github.com/lrochetta/clashofai-android/releases/tag/v0.15.0)
 
-[Essayer la version iPad avec Swift Playground](https://github.com/lrochetta/clashofai-android/releases/download/v0.14.0/ClashOfAI.swiftpm.zip) · [Nouveautés du 27 décembre](https://github.com/lrochetta/clashofai-android/releases/tag/v0.14.0)
+[Essayer la version iPad avec Swift Playground](https://github.com/lrochetta/clashofai-android/releases/download/v0.15.0/ClashOfAI.swiftpm.zip) · [Nouveautés du 27 décembre](https://github.com/lrochetta/clashofai-android/releases/tag/v0.15.0)
 
-## Au-delà des six · 27 décembre 2026
+## Les deux rives · 27 décembre 2026
 
-- Au sixième fragment, garde ta cité et ton or. Continue dans la vallée ou relance la course. En mode libre, gagne la course à l’AGI puis ouvre Opérations.
-- Propose une OPA au port, obtiens 51 % des voix et gère les deux rives. Les crises sociales et la météo modifient les cours. La guerre suspend le commerce.
-- En mode libre, choisis ta société et nomme ta cité. Retrouve son nom en reprenant ta sauvegarde.
-- Le volet Outils libère la carte. Pour le premier canon, le bouton doré affiche le prix du chantier.
-- Après le studio, découvre le film Le premier ordre. Revois-le dans le guide, avec musique et sous-titres.
+- Fais tourner les deux rives en même temps. Lance un chantier sur chacune, laisse travailler les équipes et récolte les deux réserves. Les travaux ne font pas avancer le scrutin.
+- Construis autant de mines profondes, de fonderies et de relais solaires que le terrain le permet. Rapproche les sites pour augmenter leur rendement.
+- Améliore tes mines jusqu’au niveau 8, ton noyau et tes centrales jusqu’au niveau 6. Les canons, l’académie et les trois bâtiments industriels atteignent le niveau 5.
+- Chaque niveau supplémentaire change la silhouette et les animations du bâtiment, y compris en mode Éco.
+
+## Comment développer ta ville
+
+Dans une partie libre, ouvre **Construire** pour placer un site. Si tu joues en mode histoire, commence par le premier canon. Pour gagner le bonus de 50 %, construis les trois bâtiments à huit cases ou moins de leur partenaire. Une mine profonde exploite l’énergie du relais solaire, la fonderie utilise le minerai de cette mine et le relais vend son courant à la fonderie. Touche un site pour le déplacer gratuitement, l’améliorer ou récolter son or. Le trésor collecte toutes les mines et les sites du village.
+
+Dans **Au-delà des six**, ouvre **Quartiers artisanaux**. Le premier atelier de chaque rive coûte 55 pièces et sa construction prend huit secondes. Après une OPA réussie, tu peux lancer les deux chantiers en même temps. Les réserves se remplissent pendant la gestion du village et de la région. Les dépenses et les récoltes des ateliers ne consomment aucun tour de négociation.
 
 ## Jouer
 
@@ -40,8 +45,8 @@ Pour remporter la couronne en **mode libre**, défends les trois tours et abats 
 
 L’APK est prévu pour Android 8 ou plus récent avec Android System WebView à jour. Utilise le fichier APK joint à la version et compare son empreinte SHA-256 avec celle publiée. Garde la même application installée pour conserver tes parties lors des mises à jour.
 
-La version 0.14.0 embarque le jeu, ses vidéos et ses sons. Elle utilise la permission Internet pour vérifier la version minimale sur GitHub au lancement. Le jeu solo fonctionne hors ligne sauf si une mise à jour obligatoire a déjà été détectée. La ligue et le coffre en ligne sont disponibles sur le site. Depuis la version 0.4.1, installe manuellement la première mise à jour. Les parties restent sur l’appareil. L’application et le navigateur disposent chacun de six emplacements distincts. Désinstaller l’application ou effacer ses données supprime les sauvegardes locales.
+La version 0.15.0 embarque le jeu, ses vidéos et ses sons. Elle utilise la permission Internet pour vérifier la version minimale sur GitHub au lancement. Le jeu solo fonctionne hors ligne sauf si une mise à jour obligatoire a déjà été détectée. La ligue et le coffre en ligne sont disponibles sur le site. Depuis la version 0.4.1, installe manuellement la première mise à jour. Les parties restent sur l’appareil. L’application et le navigateur disposent chacun de six emplacements distincts. Désinstaller l’application ou effacer ses données supprime les sauvegardes locales.
 
 ## Sur iPad
 
-[Télécharger le projet Swift Playground](https://github.com/lrochetta/clashofai-android/releases/download/v0.14.0/ClashOfAI.swiftpm.zip). Décompresse l’archive dans Fichiers et ouvre **ClashOfAI.swiftpm** avec Swift Playground. Le projet contient le jeu solo hors ligne. La compilation sur iPad et les essais sur appareils physiques restent à confirmer.
+[Télécharger le projet Swift Playground](https://github.com/lrochetta/clashofai-android/releases/download/v0.15.0/ClashOfAI.swiftpm.zip). Décompresse l’archive dans Fichiers et ouvre **ClashOfAI.swiftpm** avec Swift Playground. Le projet contient le jeu solo hors ligne. La compilation sur iPad et les essais sur appareils physiques restent à confirmer.
