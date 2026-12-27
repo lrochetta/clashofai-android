@@ -1,8 +1,8 @@
 {
-  "version": "0.15.0",
-  "versionCode": 15000,
-  "minimumVersionCode": 15000,
+  "version": "0.22.0",
+  "versionCode": 22000,
+  "minimumVersionCode": 22000,
   "updated": "2026-12-27",
-  "apkUrl": "https://github.com/lrochetta/clashofai-android/releases/download/v0.15.0/Clash-of-AI-0.15.0.apk",
-  "sha256": "1f55d0910479bac34cbafdacc8a80ce72433da9c1b631d536d70ebfc8e81a4c7"
+  "apkUrl": "https://github.com/lrochetta/clashofai-android/releases/download/v0.22.0/Clash-of-AI-0.22.0.apk",
+  "sha256": "0fe2df77eaf8c7af405d94458f8449815519276f8287de2edec112b46c847a12"
 }

@@ -1,8 +1,19 @@
 # Clash of AI · Android et essai iPad
 
-**[Télécharger la version 0.15.0 du 27/12/2026](https://github.com/lrochetta/clashofai-android/releases/download/v0.15.0/Clash-of-AI-0.15.0.apk)** · [Notes de version et empreinte](https://github.com/lrochetta/clashofai-android/releases/tag/v0.15.0)
+**[Télécharger la version 0.22.0 du 27/12/2026](https://github.com/lrochetta/clashofai-android/releases/download/v0.22.0/Clash-of-AI-0.22.0.apk)** · [Notes de version et empreinte](https://github.com/lrochetta/clashofai-android/releases/tag/v0.22.0)
 
-[Essayer la version iPad avec Swift Playground](https://github.com/lrochetta/clashofai-android/releases/download/v0.15.0/ClashOfAI.swiftpm.zip) · [Nouveautés du 27 décembre](https://github.com/lrochetta/clashofai-android/releases/tag/v0.15.0)
+[Essayer la version iPad avec Swift Playground](https://github.com/lrochetta/clashofai-android/releases/download/v0.22.0/ClashOfAI.swiftpm.zip) · [Nouveautés du 27 décembre](https://github.com/lrochetta/clashofai-android/releases/tag/v0.22.0)
+
+## La guerre des huit · 27 décembre 2026
+
+- Consulte l’historique de tes parties. Depuis le coffre, exporte ou restaure une sauvegarde.
+- Sur le Web, crée un compte et relie tes appareils.
+- Dans le salon coopératif, forme une équipe de quatre pour sauver le pont.
+- Participe à la guerre des huit sociétés. Négocie des alliances, fais du commerce et suis le classement de chaque saison.
+
+Dans **Sauvegardes**, choisis **Exporter et restaurer** dans l’application ou **Archives et jeu en ligne** sur le Web. Les fichiers contiennent tes villes en clair. Tu peux conserver une copie dans un dossier Google Drive ou Dropbox depuis ton gestionnaire de fichiers.
+
+Sur le Web, ouvre **Compte** et garde la clé de secours en lieu sûr. Associe un autre navigateur avec un code temporaire puis choisis **Synchro**. Dans **Salons**, crée une partie et invite tes proches avec un code par personne. Les saisons de la guerre durent vingt minutes. Chaque salon a son propre classement.
 
 ## Les deux rives · 27 décembre 2026
 
@@ -18,8 +29,6 @@ Dans une partie libre, ouvre **Construire** pour placer un site. Si tu joues en 
 Dans **Au-delà des six**, ouvre **Quartiers artisanaux**. Le premier atelier de chaque rive coûte 55 pièces et sa construction prend huit secondes. Après une OPA réussie, tu peux lancer les deux chantiers en même temps. Les réserves se remplissent pendant la gestion du village et de la région. Les dépenses et les récoltes des ateliers ne consomment aucun tour de négociation.
 
 ## Jouer
-
-Sur le Web, recharge les anciens onglets avant de reprendre une partie sur deux appareils. Si la synchronisation reste suspendue, ouvre **Coffre → Synchroniser ma ville** et compare les deux copies avant d’en choisir une.
 
 Dans ta campagne victorieuse, touche **Continuer · Au-delà des six**. Une offre publique d’achat coûte 240 pièces. Avec un port neutre, tu démarres à 36 voix. **Sauver les quais** apporte 15 voix en échange d’une caisse de vivres. À 51 voix, tiens le scrutin puis choisis la seconde rive pour construire. L’or est partagé avec ta cité et les tours sont sauvegardés automatiquement.
 
@@ -47,8 +56,8 @@ Pour remporter la couronne en **mode libre**, défends les trois tours et abats 
 
 L’APK est prévu pour Android 8 ou plus récent avec Android System WebView à jour. Utilise le fichier APK joint à la version et compare son empreinte SHA-256 avec celle publiée. Garde la même application installée pour conserver tes parties lors des mises à jour.
 
-La version 0.15.0 embarque le jeu, ses vidéos et ses sons. Elle utilise la permission Internet pour vérifier la version minimale sur GitHub au lancement. Le jeu solo fonctionne hors ligne sauf si une mise à jour obligatoire a déjà été détectée. La ligue et le coffre en ligne sont disponibles sur le site. Depuis la version 0.4.1, installe manuellement la première mise à jour. Les parties restent sur l’appareil. L’application et le navigateur disposent chacun de six emplacements distincts. Désinstaller l’application ou effacer ses données supprime les sauvegardes locales.
+La version 0.22.0 embarque le jeu, ses vidéos et ses sons. Elle utilise la permission Internet pour vérifier la version minimale sur GitHub au lancement. Le jeu solo fonctionne hors ligne sauf si une mise à jour obligatoire a déjà été détectée. La ligue et le coffre en ligne sont disponibles sur le site. Depuis la version 0.4.1, installe manuellement la première mise à jour. Les parties restent sur l’appareil. L’application et le navigateur disposent chacun de six emplacements distincts. Désinstaller l’application ou effacer ses données supprime les sauvegardes locales.
 
 ## Sur iPad
 
-[Télécharger le projet Swift Playground](https://github.com/lrochetta/clashofai-android/releases/download/v0.15.0/ClashOfAI.swiftpm.zip). Décompresse l’archive dans Fichiers et ouvre **ClashOfAI.swiftpm** avec Swift Playground. Le projet contient le jeu solo hors ligne. La compilation sur iPad et les essais sur appareils physiques restent à confirmer.
+[Télécharger le projet Swift Playground](https://github.com/lrochetta/clashofai-android/releases/download/v0.22.0/ClashOfAI.swiftpm.zip). Décompresse l’archive dans Fichiers et ouvre **ClashOfAI.swiftpm** avec Swift Playground. Le projet contient le jeu solo hors ligne. La compilation sur iPad et les essais sur appareils physiques restent à confirmer.
